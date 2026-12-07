@@ -1,0 +1,12 @@
+Plotted to '/home/abhinav/Documents/Sensor_eddy/pCB/fabrication/pCB-F_Cu.gbr'.
+Plotted to '/home/abhinav/Documents/Sensor_eddy/pCB/fabrication/pCB-B_Cu.gbr'.
+Plotted to '/home/abhinav/Documents/Sensor_eddy/pCB/fabrication/pCB-F_Paste.gbr'.
+Plotted to '/home/abhinav/Documents/Sensor_eddy/pCB/fabrication/pCB-B_Paste.gbr'.
+Plotted to '/home/abhinav/Documents/Sensor_eddy/pCB/fabrication/pCB-F_Silkscreen.gbr'.
+Plotted to '/home/abhinav/Documents/Sensor_eddy/pCB/fabrication/pCB-B_Silkscreen.gbr'.
+Plotted to '/home/abhinav/Documents/Sensor_eddy/pCB/fabrication/pCB-F_Mask.gbr'.
+Plotted to '/home/abhinav/Documents/Sensor_eddy/pCB/fabrication/pCB-B_Mask.gbr'.
+Plotted to '/home/abhinav/Documents/Sensor_eddy/pCB/fabrication/pCB-Edge_Cuts.gbr'.
+Created Gerber job file '/home/abhinav/Documents/Sensor_eddy/pCB/fabrication/pCB-job.gbrjob'.
+Info: Done.
+Info: Done.
