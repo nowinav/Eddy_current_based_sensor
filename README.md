@@ -64,7 +64,6 @@ flowchart TD
 ---
 
 ## Schematics
-> *Note: Place your exported KiCad schematic PNG (`docs/schematic.png`) and hardware setup photo (`docs/setup.jpg`) in a `docs/` folder in your repository to render them below.*
 
 ```text
 docs/
